@@ -10,9 +10,18 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/moment/)** | **[npm](https://www.npmjs.com/package/@stackline/moment-core)** | **[Issues](https://github.com/alexandroit/moment/issues)** | **[Repository](https://github.com/alexandroit/moment)**
 
-**Current package version:** `1.0.5`
+**Current package version:** `1.0.6`
 
 ---
+
+## What's new in 1.0.6
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198), `follow-redirects` 1.16.3 (CVE-2026-111755, CVE-2026-111756), `glob` 15.0.8 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006), `source-map-js` 1.3.0 (CVE-2026-93749).
+- Browser test suites run on `@stackline/karma` 2.0.0; the Grunt build keeps sorted file order, so the published `min/` bundles are byte-identical to 1.0.5.
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 24).
 
 ## Why this package?
 
@@ -22,7 +31,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/moment-core@1.0.5` |
+| Package | `@stackline/moment-core@1.0.6` |
 | API target | `See the package-specific API reference` |
 | Supported Node.js | `*` |
 | License | `MIT` |

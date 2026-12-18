@@ -1,6 +1,6 @@
 {
   "name": "@stackline/moment-core",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Maintained Moment.js API package for parsing, validating, manipulating, and formatting dates.",
   "homepage": "https://alexandro.net/docs/vanilla/moment/",
   "author": "Alexandroit (https://github.com/alexandroit)",
@@ -101,7 +101,7 @@
     "grunt-contrib-uglify": "npm:@stackline/grunt-contrib-uglify@1.0.0",
     "grunt-exec": "npm:@stackline/grunt-exec@1.0.0",
     "grunt-karma": "npm:@stackline/grunt-karma@1.0.0",
-    "karma": "npm:@stackline/karma@1.0.0",
+    "karma": "npm:@stackline/karma@2.0.0",
     "karma-chrome-launcher": "npm:@stackline/karma-chrome-launcher@1.0.0",
     "karma-firefox-launcher": "npm:@stackline/karma-firefox-launcher@1.0.0",
     "karma-qunit": "4.2.1",
@@ -123,7 +123,10 @@
   },
   "overrides": {
     "lodash": "4.18.1",
-    "karma": "$karma"
+    "karma": "$karma",
+    "glob@>=7.0.0 <8.0.0": "14.0.9",
+    "minimatch@>=10.0.0 <11.0.0": "11.0.18",
+    "glob@>=13.0.0 <14.0.0": "14.0.9"
   },
   "ender": "./ender.js",
   "dojoBuild": "package.js",

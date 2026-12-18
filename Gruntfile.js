@@ -1,4 +1,16 @@
 module.exports = function (grunt) {
+    // The glob security override (glob 7 -> 14) dropped glob 7's sorted matches; builds depend on that order.
+    var globSync = grunt.file.glob.sync;
+    grunt.file.glob = Object.create(grunt.file.glob, {
+        sync: {
+            value: function (pattern, options) {
+                return globSync(pattern, options).sort(function (a, b) {
+                    return a.localeCompare(b, 'en');
+                });
+            },
+        },
+    });
+
     grunt.initConfig({
         pkg: grunt.file.readJSON('package.json'),
         karma: {
